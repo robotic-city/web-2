@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lehký prohlížeč</string>
+
+    <!-- Výchozí stránka a vyhledávač. %s nahradí hledaný text. -->
+    <string name="home_url" translatable="false">https://m.youtube.com</string>
+    <string name="search_url" translatable="false">https://duckduckgo.com/?q=%s</string>
+
+    <string name="address_hint">Hledat nebo zadat adresu</string>
+    <string name="back">Zpět</string>
+    <string name="forward">Vpřed</string>
+    <string name="reload">Obnovit</string>
+    <string name="stop">Zastavit</string>
+    <string name="home">Domů</string>
+
+    <string name="page_crashed">Stránka spadla. Klepněte na Obnovit.</string>
+    <string name="download_unsupported">Stahování souborů prohlížeč nepodporuje.</string>
+    <string name="error_title">Stránku se nepodařilo načíst</string>
+    <string name="error_network">Zkontrolujte připojení k internetu a adresu.</string>
+    <string name="error_security">Zabezpečené spojení se nepodařilo ověřit. Zkontrolujte datum a čas v telefonu.</string>
+    <string name="error_other">Zkuste stránku obnovit.</string>
+
+    <string name="leave_page">Opustit stránku? Neuložené změny se mohou ztratit.</string>
+    <string name="resend_form">Odeslat formulář znovu?</string>
+</resources>
