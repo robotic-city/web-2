@@ -28,5 +28,5 @@ android {
 dependencies {
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("androidx.constraintlayout:constraintlayout:2.2.0")
-    implementation("org.mozilla.geckoview:geckoview-omni:133.0.20241126140602")
+    implementation("org.mozilla.geckoview:geckoview-omni:149.0.20260318190823")
 }
